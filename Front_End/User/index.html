@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Zenova — a student-led mental health initiative. Your mind matters."
+    />
+    <meta name="theme-color" content="#faf5fb" />
+    <title>Zenova - Your Mind Matters</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Fixed decorative layer: blurred color glows sit behind all content -->
+    <div class="bg-glows" aria-hidden="true">
+      <span class="glow glow--magenta"></span>
+      <span class="glow glow--lavender"></span>
+      <span class="glow glow--blush"></span>
+    </div>
+
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="Zenova home">
+          <img src="../assets/logo.jpeg" alt="Zenova Logo" class="logo" />
+          <span class="brand-name">Zenova</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#magazine">Magazine</a>
+          <a href="#programs">Future Programs</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#help" class="btn btn--primary btn--sm">Get Help</a>
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible menu shown below 880px; toggled by #navToggle in script.js -->
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#magazine">Magazine</a>
+        <a href="#programs">Future Programs</a>
+        <a href="#help" class="btn btn--primary">Get Help</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-inner">
+          <span class="eyebrow reveal"
+            >A student-led mental health initiative</span
+          >
+          <h1 class="hero-title reveal">
+            Your <span class="serif-accent">mind</span> matters
+          </h1>
+          <p class="hero-sub reveal">
+            Zenova is a student-led initiative helping students understand that
+            struggles with studying, focus, and motivation may have deeper
+            psychological causes &mdash; not personal failures. A safe, soft
+            space built by students, for students.
+          </p>
+          <div class="hero-cta reveal">
+            <a href="#help" class="btn btn--primary">Get Help Now</a>
+            <a href="#about" class="btn btn--ghost">Learn About Us</a>
+          </div>
+
+          <div class="hero-stats reveal">
+            <div class="stat">
+              <span class="stat-num">120+</span>
+              <span class="stat-label">Student members</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-num">40+</span>
+              <span class="stat-label">Articles published</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-num">15</span>
+              <span class="stat-label">Awareness sessions</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Home messaging: mission + objectives -->
+      <section class="section who" id="who">
+        <div class="container who-inner">
+          <div class="who-copy reveal">
+            <span class="section-tag">Who we are</span>
+            <h2 class="section-title">
+              A community that <span class="serif-accent">listens</span>
+            </h2>
+            <p class="muted">
+              Zenova is a student-led mental health awareness initiative
+              dedicated to helping students understand the connection between
+              their psychological well-being and academic performance. We create
+              accessible, evidence-based educational content through social
+              media, school awareness sessions, and collaborations with mental
+              health professionals to break stigma and encourage early support.
+            </p>
+            <p class="muted">
+              Our mission is to empower students with reliable knowledge,
+              practical coping strategies, and effective study techniques while
+              fostering a supportive community where no student feels alone. As
+              Zenova grows, we aim to launch an interactive mobile application
+              offering educational mental health screenings, personalized
+              learning tips, and trusted resources to help students navigate
+              both their emotional and academic challenges.
+            </p>
+          </div>
+          <div class="who-cards">
+            <div class="glass-card mini reveal">
+              <span class="mini-icon" aria-hidden="true"></span>
+              <h3>Raise awareness</h3>
+              <p class="muted">
+                About mental health and psychological disorders among students.
+              </p>
+            </div>
+            <div class="glass-card mini reveal">
+              <span class="mini-icon" aria-hidden="true"></span>
+              <h3>Help understand</h3>
+              <p class="muted">
+                Identify symptoms and the possible causes behind them.
+              </p>
+            </div>
+            <div class="glass-card mini reveal">
+              <span class="mini-icon" aria-hidden="true"></span>
+              <h3>Encourage support</h3>
+              <p class="muted">
+                Seek professional help and practical coping strategies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reels: thumbs use the Zenova logo as a soft background watermark -->
+      <section class="section latest">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">Latest content</span>
+            <h2 class="section-title">
+              Reels &amp; <span class="serif-accent">moments</span>
+            </h2>
+            <p class="muted center-narrow">
+              Bite-sized, relatable content that makes mental health awareness
+              easier to understand &mdash; on Instagram and TikTok.
+            </p>
+          </div>
+          <div class="reels-grid">
+            <article class="reel-card reveal">
+              <div class="reel-thumb">
+                <a
+                  href="https://www.instagram.com/reel/DZy6adrsPvQ/?igsh=MW9lZnhvY2M1endhYg=="
+                  target="_blank"
+                  rel="noopener"
+                  class="thumb-link"
+                  aria-label="Watch reel: why you can't focus"
+                >
+                  <span class="play-dot" aria-hidden="true"></span>
+                </a>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-tag">Reel</span>
+                <p>Why you can&apos;t focus - and it&apos;s not laziness.</p>
+              </div>
+            </article>
+            <article class="reel-card reveal">
+              <div class="reel-thumb">
+                <a
+                  href="https://www.instagram.com/reel/DZG0soEs7g_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+                  target="_blank"
+                  rel="noopener"
+                  class="thumb-link"
+                  aria-label="Watch reel: recognizing burnout"
+                >
+                  <span class="play-dot" aria-hidden="true"></span>
+                </a>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-tag">Reel</span>
+                <p>Recognizing burnout before it takes over your studies.</p>
+              </div>
+            </article>
+            <article class="reel-card reveal">
+              <div class="reel-thumb">
+                <a
+                  href="https://www.instagram.com/reel/DYg99xes44V/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+                  target="_blank"
+                  rel="noopener"
+                  class="thumb-link"
+                  aria-label="Watch reel: coping strategies"
+                >
+                  <span class="play-dot" aria-hidden="true"></span>
+                </a>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-tag">Reel</span>
+                <p>Simple coping strategies to reset your mind.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About: founder bio -->
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">About us</span>
+            <h2 class="section-title">
+              The people behind <span class="serif-accent">Zenova</span>
+            </h2>
+            <p class="muted center-narrow">
+              A full multidisciplinary team of students working across media,
+              research, and outreach &mdash; built by students, for students.
+            </p>
+          </div>
+
+          <div class="founder glass-card reveal">
+            <img
+              src="../assets/founder.jpeg"
+              class="founder-photo"
+              alt="Founder photo"
+            />
+            <div class="founder-copy">
+              <h3 class="founder-name">Ganat Sherif</h3>
+              <span class="founder-role">Founder</span>
+              <p class="muted">
+                My name is Genat Sherif Ismail Ahmed, and I am 16 years old. I
+                am a student at Obour STEM School, located in Qalyubia
+                Governorate. I am deeply passionate about psychology,
+                neuroscience, and artificial intelligence, especially in the
+                field of integrating neuroscience with AI. I have a strong love
+                for writing, and I come from Qalyubia. My initiative is born out
+                of my personal experience as a student in Obour STEM School.
+              </p>
+              <p class="muted">
+                From a young age, I struggled with a syndrome that greatly
+                affected my studies. When I entered STEM, I learned that there
+                are mental health challenges that can impact us, but they can be
+                addressed. After facing many difficulties, I decided not to let
+                any student go through these challenges alone. I created this
+                initiative to support students, raise awareness about mental
+                health issues, and ensure every student has access to the help
+                and understanding they need.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section magazine" id="magazine">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">Magazine</span>
+            <h2 class="section-title">
+              Words that <span class="serif-accent">heal</span>
+            </h2>
+            <p class="muted center-narrow">
+              Longer reads on mental health, studying, and well-being &mdash;
+              written to help students understand themselves a little better.
+            </p>
+          </div>
+          <div class="mag-grid">
+            <article class="mag-card glass-card reveal">
+              <div class="mag-thumb" aria-hidden="true"></div>
+              <div class="mag-body">
+                <span class="mag-tag">Wellbeing</span>
+                <h3>When Studying Feels Impossible</h3>
+                <p class="muted">
+                  How emotional exhaustion can quietly disguise itself as a lack
+                  of discipline.
+                </p>
+                <a href="#magazine" class="text-link">Read more</a>
+              </div>
+            </article>
+            <article class="mag-card glass-card reveal">
+              <div class="mag-thumb" aria-hidden="true"></div>
+              <div class="mag-body">
+                <span class="mag-tag">Mindfulness</span>
+                <h3>Coping Strategies That Actually Help</h3>
+                <p class="muted">
+                  Practical ways to manage stress and protect your focus during
+                  exams.
+                </p>
+                <a href="#magazine" class="text-link">Read more</a>
+              </div>
+            </article>
+            <article class="mag-card glass-card reveal">
+              <div class="mag-thumb" aria-hidden="true"></div>
+              <div class="mag-body">
+                <span class="mag-tag">Stories</span>
+                <h3>It&apos;s Not a Personal Failure</h3>
+                <p class="muted">
+                  Real student stories about recognizing struggles and asking
+                  for help.
+                </p>
+                <a href="#magazine" class="text-link">Read more</a>
+              </div>
+            </article>
+            <article class="mag-card glass-card reveal">
+              <div class="mag-thumb" aria-hidden="true"></div>
+              <div class="mag-body">
+                <span class="mag-tag">Self-care</span>
+                <h3>Knowing When to Seek Support</h3>
+                <p class="muted">
+                  The signs that it might be time to reach out to a
+                  professional.
+                </p>
+                <a href="#magazine" class="text-link">Read more</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section programs" id="programs">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">Future programs</span>
+            <h2 class="section-title">
+              What&apos;s <span class="serif-accent">coming next</span>
+            </h2>
+            <p class="muted center-narrow">
+              Our roadmap from awareness content today to direct educational
+              support for students tomorrow.
+            </p>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="glass-card timeline-card">
+                <span class="phase">Phase 01</span>
+                <h3>Content &amp; Social Media</h3>
+                <p class="muted">
+                  Research-backed short-form videos and campaigns on Instagram
+                  Reels and TikTok.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="glass-card timeline-card">
+                <span class="phase">Phase 02</span>
+                <h3>School Awareness Sessions</h3>
+                <p class="muted">
+                  In-person sessions bringing mental health conversations
+                  directly into schools.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="glass-card timeline-card">
+                <span class="phase">Phase 03</span>
+                <h3>Partnerships with Specialists</h3>
+                <p class="muted">
+                  Collaborations with psychologists and specialists to guide and
+                  verify our work.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="glass-card timeline-card">
+                <span class="phase">Phase 04</span>
+                <h3>Mobile App &amp; Programs</h3>
+                <p class="muted">
+                  An interactive app with screening quizzes, personalized study
+                  advice, and coping strategies.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section help" id="help">
+        <div class="container">
+          <div class="help-card glass-card reveal">
+            <h2 class="section-title">
+              You don&apos;t have to carry it
+              <span class="serif-accent">alone</span>
+            </h2>
+            <p class="muted center-narrow">
+              Whatever you&apos;re going through, understanding it is the first
+              step. Explore our content, follow along, and reach out &mdash;
+              we&apos;re a community built to help students feel understood.
+            </p>
+            <div class="hero-cta">
+              <a href="#help" class="btn btn--primary">Reach Out</a>
+              <a href="#magazine" class="btn btn--ghost">Explore Resources</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">Zenova</span>
+          <p class="muted footer-tagline">
+            A student-led initiative empowering students through mental health
+            awareness.
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#magazine">Magazine</a>
+            <a href="#programs">Future Programs</a>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <a href="#help">Get Help</a>
+            <a href="#magazine">Resources</a>
+            <a href="#about">Join Us</a>
+          </div>
+          <div class="footer-col">
+            <h4>Social</h4>
+            <div class="social-row">
+              <a
+                href="https://www.instagram.com/zenova.gs/"
+                target="_blank"
+                rel="noopener"
+                class="social-dot"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.tiktok.com/@zenova.gs"
+                target="_blank"
+                rel="noopener"
+                class="social-dot"
+                aria-label="TikTok"
+              >
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+              <a
+                href="https://www.whatsapp.com/channel/0029Vb84HTN1Hspw07ONWL1C"
+                target="_blank"
+                rel="noopener"
+                class="social-dot"
+                aria-label="WhatsApp"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="muted">
+          © <span id="year"></span> Zenova. Healing isn&apos;t loud — it&apos;s
+          the quiet decision to keep going.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
