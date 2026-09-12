@@ -1,0 +1,468 @@
+/* =========================================================
+   Zenova - Our Impact Page
+   Page-specific styles
+   ========================================================= */
+
+
+/* =========================================================
+   ACTIVE NAVBAR LINK
+   ========================================================= */
+
+.nav-links a.active {
+  color: var(--ink);
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.mobile-menu a.active {
+  color: var(--magenta);
+}
+
+
+/* =========================================================
+   IMPACT HERO
+   ========================================================= */
+
+.impact-hero {
+  padding-top: 5.5rem;
+  padding-bottom: 4.5rem;
+}
+
+.impact-hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.impact-hero .hero-title {
+  max-width: 850px;
+}
+
+.impact-hero .hero-sub {
+  max-width: 650px;
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   SECTION INTRO
+   ========================================================= */
+
+.impact-section {
+  padding-top: 4.5rem;
+}
+
+.impact-section-intro {
+  margin-top: 1rem;
+}
+
+.impact-programs-section {
+  padding-top: 3rem;
+}
+
+
+/* =========================================================
+   MAIN IMPACT CARD
+   ========================================================= */
+
+.impact-card {
+  overflow: hidden;
+  width: 100%;
+}
+
+.impact-card:hover {
+  box-shadow: 0 24px 60px -24px rgba(95, 40, 90, 0.42);
+}
+
+
+/* =========================================================
+   IMAGE GALLERY
+   ========================================================= */
+
+.impact-gallery {
+  width: 100%;
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.75rem;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.event-gallery {
+  grid-template-columns: 1.45fr 1fr;
+}
+
+.program-gallery {
+  grid-template-columns: 1fr 1fr;
+}
+
+.gallery-side {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.gallery-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: calc(var(--radius) - 7px);
+  min-height: 220px;
+  background:
+    linear-gradient(
+      160deg,
+      #f7d3e6,
+      #e6d2f5
+    );
+}
+
+.gallery-image--large {
+  min-height: 480px;
+}
+
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition:
+    transform 0.5s ease,
+    filter 0.5s ease;
+}
+
+.gallery-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(44, 36, 51, 0) 55%,
+      rgba(44, 36, 51, 0.12)
+    );
+  pointer-events: none;
+}
+
+.impact-card:hover .gallery-image img {
+  transform: scale(1.025);
+}
+
+
+/* =========================================================
+   IMPACT CONTENT
+   ========================================================= */
+
+.impact-content {
+  padding: 2.25rem 2.4rem 2.6rem;
+}
+
+.impact-heading-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.6rem;
+}
+
+.impact-type {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--lavender);
+  margin-bottom: 0.45rem;
+}
+
+.impact-heading-row h3 {
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+
+.impact-status {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(214, 63, 147, 0.1);
+  border: 1px solid rgba(214, 63, 147, 0.12);
+  color: var(--magenta-deep);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.impact-description {
+  max-width: 900px;
+}
+
+.impact-description > p {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.impact-description > p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   PSYCHWELL SESSION LIST
+   ========================================================= */
+
+.session-list {
+  display: grid;
+  gap: 0.8rem;
+  margin: 1.5rem 0 1.7rem;
+}
+
+.session-item {
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.42);
+  border: 1px solid rgba(214, 63, 147, 0.1);
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.session-item:hover {
+  transform: translateX(3px);
+  background: rgba(255, 255, 255, 0.62);
+  border-color: rgba(214, 63, 147, 0.18);
+}
+
+.session-number {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    rgba(247, 199, 223, 0.8),
+    rgba(211, 189, 240, 0.75)
+  );
+  color: var(--magenta-deep);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.session-item h4 {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin-bottom: 0.25rem;
+}
+
+.session-item p {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   PROGRAM CARD
+   ========================================================= */
+
+.program-card .impact-content {
+  padding-top: 2.4rem;
+}
+
+
+/* =========================================================
+   CLOSING SECTION
+   ========================================================= */
+
+.impact-closing {
+  padding-top: 4rem;
+  padding-bottom: 5.5rem;
+}
+
+.impact-closing .help-card {
+  padding: 3.2rem 2rem;
+}
+
+.impact-closing .section-tag {
+  margin-bottom: 0.8rem;
+}
+
+
+/* =========================================================
+   IMAGE ACCESSIBILITY / FOCUS
+   ========================================================= */
+
+.gallery-image:focus-within {
+  outline: 2px solid var(--magenta);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
+
+@media (max-width: 880px) {
+
+  .impact-hero {
+    padding-top: 4.5rem;
+  }
+
+  .event-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-side {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .gallery-image--large {
+    min-height: 420px;
+  }
+
+  .gallery-side .gallery-image {
+    min-height: 240px;
+  }
+
+  .program-gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .impact-content {
+    padding: 2rem 1.8rem 2.3rem;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+  .impact-hero {
+    padding-top: 4rem;
+    padding-bottom: 3rem;
+  }
+
+  .impact-section {
+    padding-top: 3.5rem;
+  }
+
+  .impact-programs-section {
+    padding-top: 1.5rem;
+  }
+
+  .impact-section-intro {
+    margin-top: 0.8rem;
+  }
+
+  .impact-gallery {
+    padding: 0.55rem;
+    gap: 0.55rem;
+  }
+
+  .event-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-side {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem;
+  }
+
+  .gallery-image {
+    min-height: 190px;
+  }
+
+  .gallery-image--large {
+    min-height: 300px;
+  }
+
+  .gallery-side .gallery-image {
+    min-height: 150px;
+  }
+
+  .program-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .program-gallery .gallery-image {
+    min-height: 230px;
+  }
+
+  .impact-content {
+    padding: 1.6rem 1.25rem 1.8rem;
+  }
+
+  .impact-heading-row {
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 1.3rem;
+  }
+
+  .impact-heading-row h3 {
+    font-size: 1.55rem;
+  }
+
+  .impact-status {
+    align-self: flex-start;
+  }
+
+  .session-list {
+    gap: 0.65rem;
+    margin: 1.3rem 0 1.5rem;
+  }
+
+  .session-item {
+    grid-template-columns: 38px 1fr;
+    gap: 0.75rem;
+    padding: 0.9rem;
+  }
+
+  .session-number {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+
+  .session-item p {
+    font-size: 0.84rem;
+  }
+
+  .impact-closing {
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .gallery-image img,
+  .session-item {
+    transition: none;
+  }
+
+}

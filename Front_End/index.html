@@ -29,42 +29,78 @@
       <span class="glow glow--blush"></span>
     </div>
 
-    <header class="navbar" id="navbar">
-      <div class="container nav-inner">
-        <a href="#home" class="brand" aria-label="Zenova home">
-          <img src="./assets/logo.jpeg" alt="Zenova Logo" class="logo" />
-          <span class="brand-name">Zenova</span>
-        </a>
+    <!-- ========================= NAVBAR ========================= -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
 
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#home">Home</a>
-          <a href="#about">About Us</a>
-          <a href="#magazine">Magazine</a>
-          <a href="#programs">Future Programs</a>
-        </nav>
+    <a href="#home" class="brand" aria-label="Zenova home">
+      <img
+        src="./assets/logo.jpeg"
+        alt="Zenova Logo"
+        class="logo"
+      />
+      <span class="brand-name">Zenova</span>
+    </a>
 
-        <div class="nav-actions">
-          <a href="#help" class="btn btn--primary btn--sm">Get Help</a>
-          <button
-            class="nav-toggle"
-            id="navToggle"
-            aria-label="Toggle menu"
-            aria-expanded="false"
-          >
-            <span></span><span></span><span></span>
-          </button>
-        </div>
-      </div>
+    <!-- Desktop navigation -->
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#magazine">Magazine</a>
+      <a href="#programs">Future Programs</a>
+      <a href="./impact.html">Our Impact</a>
+    </nav>
 
-      <!-- Collapsible menu shown below 880px; toggled by #navToggle in script.js -->
-      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#magazine">Magazine</a>
-        <a href="#programs">Future Programs</a>
-        <a href="#help" class="btn btn--primary">Get Help</a>
-      </nav>
-    </header>
+    <div class="nav-actions">
+
+      <a
+        href="https://whatsapp.com/channel/0029Vb84HTN1Hspw07ONWL1C"
+        class="btn btn--primary btn--sm"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Get Help
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Mobile navigation -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+
+    <a href="#home">Home</a>
+
+    <a href="#about">About Us</a>
+
+    <a href="#magazine">Magazine</a>
+
+    <a href="#programs">Future Programs</a>
+
+    <a href="./impact.html">Our Impact</a>
+
+    <a
+      href="https://whatsapp.com/channel/0029Vb84HTN1Hspw07ONWL1C"
+      class="btn btn--primary"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Get Help
+    </a>
+
+  </nav>
+</header>
 
     <main>
       <section class="hero section" id="home">
@@ -93,12 +129,12 @@
             </div>
             <div class="stat-divider" aria-hidden="true"></div>
             <div class="stat">
-              <span class="stat-num">400+</span>
+              <span class="stat-num">3000+</span>
               <span class="stat-label">Students impacted</span>
             </div>
             <div class="stat-divider" aria-hidden="true"></div>
             <div class="stat">
-              <span class="stat-num">20+</span>
+              <span class="stat-num">500+</span>
               <span class="stat-label">Psychology topics</span>
             </div>
           </div>
@@ -132,29 +168,36 @@
             </p>
           </div>
           <div class="who-cards">
-            <div class="glass-card mini reveal">
-              <span class="mini-icon" aria-hidden="true"></span>
-              <h3>Raise awareness</h3>
-              <p class="muted">
-                About mental health and psychological disorders among students.
-              </p>
-            </div>
-            <div class="glass-card mini reveal">
-              <span class="mini-icon" aria-hidden="true"></span>
-              <h3>Help understand</h3>
-              <p class="muted">
-                Identify symptoms and the possible causes behind them.
-              </p>
-            </div>
-            <div class="glass-card mini reveal">
-              <span class="mini-icon" aria-hidden="true"></span>
-              <h3>Encourage support</h3>
-              <p class="muted">
-                Seek professional help and practical coping strategies.
-              </p>
-            </div>
-          </div>
+        <div class="glass-card mini reveal">
+          <span class="mini-icon">
+            <img src="./assets/logo.jpeg" alt="" />
+          </span>
+          <h3>Raise awareness</h3>
+          <p class="muted">
+            About mental health and psychological disorders among students.
+          </p>
         </div>
+
+        <div class="glass-card mini reveal">
+          <span class="mini-icon">
+            <img src="./assets/logo.jpeg" alt="" />
+          </span>
+          <h3>Help understand</h3>
+          <p class="muted">
+            Identify symptoms and the possible causes behind them.
+          </p>
+        </div>
+
+        <div class="glass-card mini reveal">
+          <span class="mini-icon">
+            <img src="./assets/logo.jpeg" alt="" />
+          </span>
+          <h3>Encourage support</h3>
+          <p class="muted">
+            Seek professional help and practical coping strategies.
+          </p>
+        </div>
+      </div>
       </section>
 
       <!-- Reels: thumbs use the Zenova logo as a soft background watermark -->
@@ -399,26 +442,59 @@
           </ol>
         </div>
       </section>
-
-      <section class="section help" id="help">
+      <!-- =========================
+           SAFE SPACE SECTION
+           ========================= -->
+      <section class="section safespace" id="safespace">
         <div class="container">
           <div class="help-card glass-card reveal">
+            <span class="section-tag">Safe Space</span>
             <h2 class="section-title">
-              You don&apos;t have to carry it
-              <span class="serif-accent">alone</span>
+              Share your story <span class="serif-accent">anonymously</span>
             </h2>
-            <p class="muted center-narrow">
-              Whatever you&apos;re going through, understanding it is the first
-              step. Explore our content, follow along, and reach out &mdash;
-              we&apos;re a community built to help students feel understood.
-            </p>
+
+            <div class="safespace-copy">
+              <p class="muted">
+                Our Safe Space is a place where you can anonymously write, ask a
+                question, share your story, or talk about anything you need help
+                with without anyone knowing who you are.
+              </p>
+              <p class="muted">
+                Your questions and stories will be shared anonymously on our
+                WhatsApp channel, where they will be answered with guidance from
+                a psychologist. We’ll do our best to support you and help you
+                understand what you’re going through.
+              </p>
+              <p class="muted">
+                If we notice that a certain issue is common or repeatedly asked
+                about, we may also create a dedicated video about it on Zenova’s
+                social media platforms to spread awareness and help more people.
+              </p>
+            </div>
+
             <div class="hero-cta">
-              <a href="#help" class="btn btn--primary">Reach Out</a>
-              <a href="#magazine" class="btn btn--ghost">Explore Resources</a>
+              <a
+                href="https://forms.gle/iNuozcW5uT6Royez9"
+                target="_blank"
+                rel="noopener"
+                class="btn btn--primary"
+              >
+                Submit Anonymously
+              </a>
+              <a
+                href="https://whatsapp.com/channel/0029Vb84HTN1Hspw07ONWL1C"
+                target="_blank"
+                rel="noopener"
+                class="btn btn--ghost safespace-btn"
+              >
+                <i class="fa-brands fa-whatsapp"></i> Follow Zenova on WhatsApp
+                ✨
+              </a>
             </div>
           </div>
         </div>
       </section>
+      <
     </main>
 
     <footer class="footer">
